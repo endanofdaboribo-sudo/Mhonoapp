@@ -1,0 +1,8 @@
+{
+  "name": "Remix NadaDesk",
+  "description": "Konsol mixer audio analog 6-channel real-time dengan Equalizer (EQ) 3-band per channel, kurva respons frekuensi, fader taktil, dan meter VU analog.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
